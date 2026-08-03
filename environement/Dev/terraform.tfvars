@@ -3,6 +3,11 @@ rg_v_1 = {
     rg_name     = "tim"
     rg_location = "centralindia"
   }
+
+  rg2 = {
+    rg_name     = "him"
+    rg_location = "centralindia"
+  }
 }
 # stg_v_1 = {
 #   stg1 = {
