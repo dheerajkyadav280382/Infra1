@@ -5,6 +5,9 @@ rg_v_1 = {
   }
   rg3 = {
     rg_name     = "gim"
+
+  rg2 = {
+    rg_name     = "him"
     rg_location = "centralindia"
   }
 }
